@@ -20,7 +20,7 @@
     <PackageReference Include="Azure.Identity" Version="1.21.0" />
     <PackageReference Include="Dapper" Version="2.1.100" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
-    <PackageReference Include="NodaTime" Version="3.3.7" />
+    <PackageReference Include="NodaTime" Version="3.3.9" />
   </ItemGroup>
 
 </Project>
